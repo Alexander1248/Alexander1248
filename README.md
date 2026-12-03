@@ -61,7 +61,7 @@ I work across multiple domains including:
 
 ## 🚀 Main Projects
 
-### [Igdrasil Project](https://github.com/Igdrasil-Engine)
+### [Igdrasil Project](https://github.com/Igdrasil-Project)
 
 Collection of projects focused on graphics, engine development, simulations, and experimental systems.
 
